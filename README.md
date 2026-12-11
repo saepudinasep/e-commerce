@@ -8,11 +8,11 @@ E-Commerce Checkout System adalah aplikasi berbasis web yang memungkinkan penggu
 
 ### Prerequisites
 
-1. **PHP**: Versi 8.0 atau lebih baru
+1. **PHP**: Versi 8.3 atau lebih baru (termasuk PHP 8.5)
 2. **Composer**: Manajer paket PHP
 3. **Laravel**: Versi yang sesuai dengan `composer.json`
 4. **MySQL/MariaDB**: Database server
-5. **Node.js** dan **NPM**: Untuk manajemen paket frontend
+5. **Node.js**: Versi 20.19+ atau 22.12+, dan **NPM** untuk dependensi frontend
 
 ### Langkah-langkah
 
@@ -30,6 +30,9 @@ E-Commerce Checkout System adalah aplikasi berbasis web yang memungkinkan penggu
     ```bash
     composer install
     ```
+
+    Lock file Composer dibuat dengan target PHP 8.3 agar dependensinya tetap
+    kompatibel dengan versi minimum yang didukung proyek.
 
     Install dependensi frontend menggunakan NPM:
 
